@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>文化大學 - 官方網站（範例）</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="logo">文化大學</div>
+      <nav class="main-nav">
+        <a href="#home">首頁</a>
+        <a href="#about">關於我們</a>
+        <a href="#departments">系所介紹</a>
+        <a href="#news">最新消息</a>
+        <a href="#contact">聯絡我們</a>
+      </nav>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container">
+        <h1>歡迎來到文化大學</h1>
+        <p>致力於涵養人文素養與推動學術研究的綜合性大學範例網站。</p>
+        <p><a class="btn" href="#about">認識我們</a></p>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>關於文化大學</h2>
+      <p>文化大學（範例）成立於民國 XX 年，提供多元的學術課程，鼓勵跨領域學習。</p>
+      <div class="stats">
+        <div>
+          <strong>20+</strong>
+          <span>系所</span>
+        </div>
+        <div>
+          <strong>15000+</strong>
+          <span>學生</span>
+        </div>
+        <div>
+          <strong>2000+</strong>
+          <span>校友</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="departments" class="container departments">
+      <h2>系所介紹</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>中文系</h3>
+          <p>培養語文與文學研究人才，強調閱讀與寫作能量。</p>
+        </article>
+        <article class="card">
+          <h3>歷史系</h3>
+          <p>以史為鏡，探討文化脈絡與時代變遷。</p>
+        </article>
+        <article class="card">
+          <h3>傳播系</h3>
+          <p>結合理論與實務，培養媒體與傳播專業人才。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="news" class="container news">
+      <h2>最新消息</h2>
+      <ul id="news-list">
+        <!-- 由 JS 生成最新消息 -->
+      </ul>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>聯絡我們</h2>
+      <form id="contact-form">
+        <div class="form-row">
+          <label for="name">姓名</label>
+          <input id="name" name="name" type="text" required>
+        </div>
+        <div class="form-row">
+          <label for="email">電子郵件</label>
+          <input id="email" name="email" type="email" required>
+        </div>
+        <div class="form-row">
+          <label for="message">留言</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <div class="form-row">
+          <button type="submit" class="btn">送出</button>
+        </div>
+      </form>
+      <div id="form-result" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 文化大學 範例網站</p>
+      <p>地址：台北市中正區文化路 123 號</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
